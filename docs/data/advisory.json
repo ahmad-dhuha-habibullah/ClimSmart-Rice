@@ -26,9 +26,9 @@
    "stage": "Panicle initiation",
    "kg_n": 30,
    "target": "2026-12-16",
-   "best": "2026-12-13",
-   "rain48": 16.8,
-   "rain72": 33.2,
+   "best": "2026-12-15",
+   "rain48": 13.2,
+   "rain72": 25.4,
    "risk": "MODERATE",
    "status": "FORECAST",
    "action": "Split dose / delay"
@@ -36,88 +36,83 @@
  ],
  "daily": [
   {
-   "date": "2026-12-02",
-   "rain": 2.1,
-   "risk": "MODERATE"
-  },
-  {
    "date": "2026-12-03",
-   "rain": 13.6,
+   "rain": 2.5,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-04",
-   "rain": 7.8,
+   "rain": 10.9,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-05",
-   "rain": 12.7,
+   "rain": 11.7,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-06",
-   "rain": 8.9,
+   "rain": 8.6,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-07",
-   "rain": 11.4,
+   "rain": 12.4,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-08",
-   "rain": 11.0,
+   "rain": 10.5,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-09",
-   "rain": 3.4,
+   "rain": 10.0,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-10",
-   "rain": 9.8,
+   "rain": 14.6,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-11",
-   "rain": 8.4,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-12",
-   "rain": 12.6,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-13",
    "rain": 7.2,
    "risk": "MODERATE"
   },
   {
-   "date": "2026-12-14",
-   "rain": 9.6,
+   "date": "2026-12-12",
+   "rain": 7.8,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2026-12-13",
+   "rain": 15.0,
    "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-14",
+   "rain": 12.4,
+   "risk": "MODERATE"
   },
   {
    "date": "2026-12-15",
-   "rain": 16.4,
-   "risk": "HIGH"
+   "rain": 9.6,
+   "risk": "MODERATE"
   },
   {
    "date": "2026-12-16",
-   "rain": 17.8,
-   "risk": "HIGH"
+   "rain": 3.6,
+   "risk": "MODERATE"
   },
   {
    "date": "2026-12-17",
-   "rain": 12.4,
-   "risk": "HIGH"
+   "rain": 12.2,
+   "risk": "MODERATE"
   },
   {
    "date": "2026-12-18",
-   "rain": 15.766666666666666,
+   "rain": 9.3,
    "risk": "MODERATE"
   },
   {
