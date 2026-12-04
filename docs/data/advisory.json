@@ -26,98 +26,93 @@
    "stage": "Panicle initiation",
    "kg_n": 30,
    "target": "2026-12-16",
-   "best": "2026-12-15",
-   "rain48": 13.2,
-   "rain72": 25.4,
-   "risk": "MODERATE",
+   "best": "2026-12-17",
+   "rain48": 26.0,
+   "rain72": 30.5,
+   "risk": "HIGH",
    "status": "FORECAST",
-   "action": "Split dose / delay"
+   "action": "Hold - heavy rain expected"
   }
  ],
  "daily": [
   {
-   "date": "2026-12-03",
-   "rain": 2.5,
-   "risk": "MODERATE"
-  },
-  {
    "date": "2026-12-04",
-   "rain": 10.9,
-   "risk": "MODERATE"
+   "rain": 11.9,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-05",
-   "rain": 11.7,
-   "risk": "MODERATE"
+   "rain": 22.8,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-06",
-   "rain": 8.6,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-07",
-   "rain": 12.4,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-08",
-   "rain": 10.5,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-09",
-   "rain": 10.0,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-10",
-   "rain": 14.6,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-11",
-   "rain": 7.2,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2026-12-12",
    "rain": 7.8,
    "risk": "MODERATE"
   },
   {
-   "date": "2026-12-13",
+   "date": "2026-12-07",
+   "rain": 16.0,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-08",
+   "rain": 13.7,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2026-12-09",
+   "rain": 6.6,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2026-12-10",
+   "rain": 14.4,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-11",
    "rain": 15.0,
    "risk": "HIGH"
   },
   {
-   "date": "2026-12-14",
-   "rain": 12.4,
+   "date": "2026-12-12",
+   "rain": 11.4,
    "risk": "MODERATE"
+  },
+  {
+   "date": "2026-12-13",
+   "rain": 9.6,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-14",
+   "rain": 9.4,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-15",
-   "rain": 9.6,
-   "risk": "MODERATE"
+   "rain": 26.0,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-16",
-   "rain": 3.6,
-   "risk": "MODERATE"
+   "rain": 23.4,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-17",
-   "rain": 12.2,
-   "risk": "MODERATE"
+   "rain": 22.2,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-18",
-   "rain": 9.3,
-   "risk": "MODERATE"
+   "rain": 3.8,
+   "risk": "LOW"
   },
   {
    "date": "2026-12-19",
-   "rain": 8.566666666666666,
+   "rain": 4.5,
    "risk": "MODERATE"
   },
   {
