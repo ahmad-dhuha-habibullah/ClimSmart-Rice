@@ -26,9 +26,9 @@
    "stage": "Panicle initiation",
    "kg_n": 30,
    "target": "2026-12-16",
-   "best": "2026-12-14",
-   "rain48": 14.1,
-   "rain72": 31.5,
+   "best": "2026-12-15",
+   "rain48": 24.2,
+   "rain72": 38.3,
    "risk": "MODERATE",
    "status": "FORECAST",
    "action": "Split dose / delay"
@@ -36,88 +36,83 @@
  ],
  "daily": [
   {
-   "date": "2026-12-10",
-   "rain": 5.1,
-   "risk": "MODERATE"
-  },
-  {
    "date": "2026-12-11",
-   "rain": 13.6,
+   "rain": 7.1,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-12",
-   "rain": 1.9,
+   "rain": 3.5,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-13",
-   "rain": 14.3,
-   "risk": "MODERATE"
+   "rain": 11.8,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-14",
-   "rain": 8.1,
-   "risk": "MODERATE"
+   "rain": 18.2,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-15",
-   "rain": 6.0,
+   "rain": 9.9,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-16",
-   "rain": 17.4,
+   "rain": 14.3,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-17",
-   "rain": 8.4,
-   "risk": "MODERATE"
+   "rain": 14.1,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-18",
-   "rain": 12.0,
-   "risk": "MODERATE"
+   "rain": 13.2,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-19",
-   "rain": 12.4,
-   "risk": "MODERATE"
+   "rain": 14.4,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-20",
-   "rain": 9.8,
+   "rain": 13.4,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-21",
-   "rain": 16.0,
+   "rain": 34.4,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-22",
-   "rain": 5.6,
+   "rain": 11.8,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-23",
-   "rain": 29.4,
+   "rain": 26.0,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-24",
-   "rain": 19.6,
+   "rain": 16.4,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-25",
-   "rain": 22.4,
+   "rain": 15.6,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-26",
-   "rain": 6.3999999999999995,
+   "rain": 10.0,
    "risk": "MODERATE"
   },
   {
