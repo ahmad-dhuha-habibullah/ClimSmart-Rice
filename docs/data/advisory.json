@@ -27,97 +27,92 @@
    "kg_n": 30,
    "target": "2026-12-16",
    "best": "2026-12-19",
-   "rain48": 21.8,
-   "rain72": 33.4,
-   "risk": "MODERATE",
+   "rain48": 27.5,
+   "rain72": 45.2,
+   "risk": "HIGH",
    "status": "FORECAST",
-   "action": "Split dose / delay"
+   "action": "Hold - heavy rain expected"
   }
  ],
  "daily": [
   {
-   "date": "2026-12-15",
-   "rain": 5.8,
-   "risk": "HIGH"
-  },
-  {
    "date": "2026-12-16",
-   "rain": 19.5,
+   "rain": 25.3,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-17",
-   "rain": 26.7,
+   "rain": 20.2,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-18",
-   "rain": 15.8,
+   "rain": 13.8,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-19",
-   "rain": 13.8,
-   "risk": "MODERATE"
+   "rain": 18.6,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-20",
-   "rain": 8.0,
-   "risk": "MODERATE"
+   "rain": 8.9,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-21",
-   "rain": 11.6,
+   "rain": 17.7,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-22",
-   "rain": 5.8,
+   "rain": 5.4,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-23",
-   "rain": 7.0,
-   "risk": "HIGH"
+   "rain": 9.0,
+   "risk": "MODERATE"
   },
   {
    "date": "2026-12-24",
-   "rain": 22.4,
+   "rain": 14.0,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-25",
-   "rain": 9.2,
+   "rain": 12.2,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-26",
-   "rain": 11.8,
+   "rain": 14.2,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-27",
-   "rain": 20.0,
+   "rain": 8.6,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-28",
-   "rain": 15.0,
+   "rain": 21.6,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-29",
-   "rain": 18.0,
+   "rain": 10.2,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-30",
-   "rain": 10.95,
-   "risk": "MODERATE"
+   "rain": 18.0,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-31",
-   "rain": 9.966666666666667,
+   "rain": 8.9,
    "risk": "MODERATE"
   },
   {
