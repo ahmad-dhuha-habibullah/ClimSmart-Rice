@@ -27,8 +27,8 @@
    "kg_n": 30,
    "target": "2026-12-16",
    "best": "2026-12-19",
-   "rain48": 38.8,
-   "rain72": 46.5,
+   "rain48": 45.4,
+   "rain72": 53.3,
    "risk": "HIGH",
    "status": "FORECAST",
    "action": "Hold - heavy rain expected"
@@ -37,88 +37,88 @@
  "daily": [
   {
    "date": "2026-12-19",
-   "rain": 14.7,
+   "rain": 26.5,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-20",
-   "rain": 24.1,
+   "rain": 18.9,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-21",
-   "rain": 7.7,
+   "rain": 7.9,
    "risk": "LOW"
   },
   {
    "date": "2026-12-22",
-   "rain": 0.8,
+   "rain": 0.9,
    "risk": "LOW"
   },
   {
    "date": "2026-12-23",
-   "rain": 2.7,
+   "rain": 6.2,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-24",
-   "rain": 11.2,
-   "risk": "MODERATE"
+   "rain": 14.4,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-25",
-   "rain": 12.8,
-   "risk": "MODERATE"
+   "rain": 15.9,
+   "risk": "HIGH"
   },
   {
    "date": "2026-12-26",
-   "rain": 12.0,
+   "rain": 31.2,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-27",
-   "rain": 15.0,
+   "rain": 21.8,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-28",
-   "rain": 19.2,
+   "rain": 20.8,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-29",
-   "rain": 16.2,
+   "rain": 21.0,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-30",
-   "rain": 14.0,
+   "rain": 20.8,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-31",
-   "rain": 27.8,
+   "rain": 16.2,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-01",
-   "rain": 18.0,
-   "risk": "HIGH"
+   "rain": 11.4,
+   "risk": "MODERATE"
   },
   {
    "date": "2027-01-02",
-   "rain": 12.5,
+   "rain": 9.6,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-03",
-   "rain": 12.9,
-   "risk": "HIGH"
+   "rain": 16.2,
+   "risk": "MODERATE"
   },
   {
    "date": "2027-01-04",
-   "rain": 21.366666666666664,
-   "risk": "HIGH"
+   "rain": 5.0,
+   "risk": "MODERATE"
   },
   {
    "date": "2027-01-05",
