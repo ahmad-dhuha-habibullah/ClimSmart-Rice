@@ -26,104 +26,94 @@
    "stage": "Panicle initiation",
    "kg_n": 30,
    "target": "2026-12-16",
-   "best": "2026-12-19",
-   "rain48": 45.4,
-   "rain72": 53.3,
+   "best": "2026-12-16",
+   "rain48": 52.4,
+   "rain72": 61.1,
    "risk": "HIGH",
-   "status": "FORECAST",
-   "action": "Hold - heavy rain expected"
+   "status": "DONE",
+   "action": "-"
   }
  ],
  "daily": [
   {
-   "date": "2026-12-19",
-   "rain": 26.5,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-20",
-   "rain": 18.9,
-   "risk": "HIGH"
-  },
-  {
    "date": "2026-12-21",
-   "rain": 7.9,
-   "risk": "LOW"
+   "rain": 20.7,
+   "risk": "MODERATE"
   },
   {
    "date": "2026-12-22",
-   "rain": 0.9,
+   "rain": 1.9,
    "risk": "LOW"
   },
   {
    "date": "2026-12-23",
-   "rain": 6.2,
+   "rain": 7.5,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-24",
-   "rain": 14.4,
+   "rain": 9.1,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-25",
-   "rain": 15.9,
+   "rain": 22.9,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-26",
-   "rain": 31.2,
+   "rain": 12.4,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-27",
-   "rain": 21.8,
+   "rain": 13.4,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-28",
-   "rain": 20.8,
+   "rain": 13.2,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-29",
-   "rain": 21.0,
+   "rain": 17.2,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-30",
-   "rain": 20.8,
+   "rain": 25.4,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-31",
-   "rain": 16.2,
+   "rain": 14.4,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-01",
-   "rain": 11.4,
-   "risk": "MODERATE"
+   "rain": 17.8,
+   "risk": "HIGH"
   },
   {
    "date": "2027-01-02",
-   "rain": 9.6,
+   "rain": 25.4,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-03",
-   "rain": 16.2,
-   "risk": "MODERATE"
+   "rain": 8.8,
+   "risk": "HIGH"
   },
   {
    "date": "2027-01-04",
-   "rain": 5.0,
-   "risk": "MODERATE"
+   "rain": 13.5,
+   "risk": "HIGH"
   },
   {
    "date": "2027-01-05",
-   "rain": 8.200000000000001,
-   "risk": "MODERATE"
+   "rain": 20.5,
+   "risk": "HIGH"
   },
   {
    "date": "2027-01-06",
