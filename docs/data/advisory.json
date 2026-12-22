@@ -36,88 +36,83 @@
  ],
  "daily": [
   {
-   "date": "2026-12-21",
-   "rain": 20.7,
-   "risk": "MODERATE"
-  },
-  {
    "date": "2026-12-22",
-   "rain": 1.9,
+   "rain": 0.1,
    "risk": "LOW"
   },
   {
    "date": "2026-12-23",
-   "rain": 7.5,
+   "rain": 4.5,
    "risk": "MODERATE"
   },
   {
    "date": "2026-12-24",
-   "rain": 9.1,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-25",
-   "rain": 22.9,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-26",
-   "rain": 12.4,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-27",
-   "rain": 13.4,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-28",
-   "rain": 13.2,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-29",
    "rain": 17.2,
    "risk": "HIGH"
   },
   {
+   "date": "2026-12-25",
+   "rain": 14.6,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-26",
+   "rain": 13.2,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2026-12-27",
+   "rain": 10.2,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-28",
+   "rain": 15.0,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-29",
+   "rain": 11.4,
+   "risk": "HIGH"
+  },
+  {
    "date": "2026-12-30",
-   "rain": 25.4,
+   "rain": 19.0,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-31",
-   "rain": 14.4,
+   "rain": 22.2,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-01",
-   "rain": 17.8,
+   "rain": 26.0,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-02",
-   "rain": 25.4,
-   "risk": "HIGH"
+   "rain": 6.6,
+   "risk": "MODERATE"
   },
   {
    "date": "2027-01-03",
-   "rain": 8.8,
-   "risk": "HIGH"
+   "rain": 7.2,
+   "risk": "MODERATE"
   },
   {
    "date": "2027-01-04",
-   "rain": 13.5,
+   "rain": 8.4,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-05",
-   "rain": 20.5,
+   "rain": 21.5,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-06",
-   "rain": 11.633333333333333,
+   "rain": 9.7,
    "risk": "MODERATE"
   },
   {
