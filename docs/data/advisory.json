@@ -36,88 +36,83 @@
  ],
  "daily": [
   {
-   "date": "2026-12-25",
-   "rain": 7.8,
-   "risk": "HIGH"
-  },
-  {
    "date": "2026-12-26",
-   "rain": 21.1,
+   "rain": 23.1,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-27",
-   "rain": 31.2,
+   "rain": 14.4,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-28",
-   "rain": 8.5,
+   "rain": 22.1,
    "risk": "HIGH"
   },
   {
    "date": "2026-12-29",
-   "rain": 17.4,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-30",
-   "rain": 12.7,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2026-12-31",
-   "rain": 25.0,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2027-01-01",
-   "rain": 16.4,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2027-01-02",
-   "rain": 10.4,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2027-01-03",
-   "rain": 7.2,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2027-01-04",
-   "rain": 16.8,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2027-01-05",
-   "rain": 25.2,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2027-01-06",
-   "rain": 27.4,
-   "risk": "HIGH"
-  },
-  {
-   "date": "2027-01-07",
-   "rain": 4.4,
-   "risk": "MODERATE"
-  },
-  {
-   "date": "2027-01-08",
    "rain": 12.0,
    "risk": "HIGH"
   },
   {
+   "date": "2026-12-30",
+   "rain": 21.9,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2026-12-31",
+   "rain": 20.7,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2027-01-01",
+   "rain": 10.6,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2027-01-02",
+   "rain": 22.6,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2027-01-03",
+   "rain": 32.0,
+   "risk": "HIGH"
+  },
+  {
+   "date": "2027-01-04",
+   "rain": 10.4,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2027-01-05",
+   "rain": 5.4,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2027-01-06",
+   "rain": 7.2,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2027-01-07",
+   "rain": 6.4,
+   "risk": "MODERATE"
+  },
+  {
+   "date": "2027-01-08",
+   "rain": 11.4,
+   "risk": "HIGH"
+  },
+  {
    "date": "2027-01-09",
-   "rain": 15.0,
+   "rain": 21.05,
    "risk": "HIGH"
   },
   {
    "date": "2027-01-10",
-   "rain": 14.6,
+   "rain": 8.1,
    "risk": "HIGH"
   },
   {
